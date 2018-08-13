@@ -17,3 +17,17 @@ This will create a Docker container with a postgres database, redis mem cache an
 Finally, the app can be shutdown by simply running the teardown.sh script
 
 `./teardown.sh`
+
+### Issues
+**Issue 1**.
+  Docker has an error when starting redis or postgres.
+
+**Solution 1**.
+  Just Restart docker `docker stop $(docker ps -a -q)`and hit restart on GUI.
+
+**Issue 2**
+  Docker is unable to init DB
+
+**Solution 2**
+  Run the `./teardown.sh` script and re-run `./setup.sh`
+
