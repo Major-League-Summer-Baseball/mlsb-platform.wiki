@@ -15,4 +15,6 @@
 
 [Jinja2](http://jinja.pocoo.org/docs/2.10/): the templating language used to create html pages
 
+[MongoDB](https://www.mongodb.com/): the NoSQL database that the facebook bot uses for storage
+
 
