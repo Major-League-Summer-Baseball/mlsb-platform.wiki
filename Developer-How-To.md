@@ -3,10 +3,10 @@
 ### [Stack](Stack)
 ### [Database Design](Database)
 
-## Environment
+## Local Environment
 ### Initial Setup with Docker
 ### Testing
 
-## [Heroku](Heroku)
-### Branches
+## Production Environment
+## [Heroku](Heroku) 
 ### [Facebook Bot](Facebook-Bot)
