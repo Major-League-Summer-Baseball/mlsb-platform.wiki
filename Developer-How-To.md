@@ -7,6 +7,6 @@
 ### Initial Setup with Docker
 ### Testing
 
-## Pushing to Heroku
+## Heroku
 ### Branches
 ### Facebook Bot
