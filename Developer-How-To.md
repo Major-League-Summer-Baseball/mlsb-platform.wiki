@@ -1,19 +1,19 @@
 # Developer How to
-### Initial Notes
+## Initial Notes
 **[Stack](Stack)**
 
 **[Database Design](Database)**
 
 ***
 
-### Local Environment
+## Local Environment
 **[Initial Setup with Docker](Initial-Setup-with-Docker)**
 
 **Testing**
 
 ***
 
-### Production Environment
+## Production Environment
 **[Heroku](Heroku)**
 
 **[Facebook Bot](Facebook-Bot)**
