@@ -1,4 +1,4 @@
-# [Home](wiki)
+# [Home](Home)
 
 ***
 ## [Developer how to](Developer-How-To)
