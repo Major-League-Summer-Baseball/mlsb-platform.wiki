@@ -23,9 +23,9 @@ The following outlines some environment variables that are used. The default is 
 ### MLSB-Bot Environment Variables
 The following are the Environemtn variables used for the Facebook bot.
 
-**PAGE_ACCESS_TOKEN(set by Facebook): the page access token.
+**PAGE_ACCESS_TOKEN(set by Facebook)**: the page access token.
 
-**VERIFY_TOKEN(set by Facebook): the verify token.
+**VERIFY_TOKEN(set by Facebook)**: the verify token.
 
 Both of the above tokens are used by Facebook to confirm it is communicating with the bot and that your bot is communicating with Facebook.
 
