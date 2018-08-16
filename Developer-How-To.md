@@ -9,6 +9,8 @@
 ## Local Environment
 **[Initial Setup with Docker](Initial-Setup-with-Docker)**
 
+**[Initial Setup with No Docker](Initial-Setup-with-No-Docker)**
+
 **Testing**
 
 ***
