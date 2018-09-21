@@ -1,12 +1,12 @@
 # Convenor Guide
 
 ***
-### Getting started
-### Sponsors
-### Importing Teams
-### Schedule Stuff
-### Making Posts
-### Potential Issues
+### [Getting started](Getting-started)
+### [Sponsors](Sponsors)
+### [Importing Teams](Importing-Teams)
+### [Schedule Stuff](Schedule-Stuff)
+### [Making Posts(Making-Posts)
+### [Potential Issues](Potential-Issues)
 
 
 
