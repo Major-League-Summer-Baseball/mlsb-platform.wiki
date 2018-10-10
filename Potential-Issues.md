@@ -1,4 +1,4 @@
 # Potential Issues
 
 ***
-TODO
+LOTS OF THEM WILL ADD AS THEY COME UP
