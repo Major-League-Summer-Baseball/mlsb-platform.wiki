@@ -11,3 +11,6 @@ Pictures for posts can be added to api/static/pictures/posts/FILENAME.png.
 
 ### Some issues
 The code for this is pretty flaky and special characters can cause issues. I would just recommend keeping them simple and limit the number of photos you use
+
+### Post not Appearing
+Make sure to deploy to [Heroku](Heroku#pushing-and-deployment)
