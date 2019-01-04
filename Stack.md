@@ -5,7 +5,7 @@
 
 [Flask-SQLAlchemy](http://flask-sqlalchemy.pocoo.org/2.3/): A postgres database is created by Flask-SQLAlchemy.
 
-[Flask-RESTful](https://flask-restful.readthedocs.io/en/latest/): used to create variable API
+[Flask-RESTful](https://flask-restful.readthedocs.io/en/latest/): used to create APIs
 
 [Heorku](https://dashboard.heroku.com/): hosts the the website and facebook-bot (separate applications)
 
