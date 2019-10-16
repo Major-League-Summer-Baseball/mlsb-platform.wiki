@@ -11,8 +11,6 @@
 **Flask and Dependencies**
 `pip install -r requirements.txt`
 
-**[Memcache](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-memcached-on-ubuntu-16-04)**: this is tough to figure out on windows and is only needed if not using redis. Pylibmc is not needed if just using redis and can be removed from requirements.txt.
-
 ***
 ## Launching the application
 1. Initialize the postgres service and create a database.
