@@ -1,10 +1,6 @@
 # Welcome to the mlsb-platform wiki!
-## General Important Notes
-1. Do not delete old sponsors (just deactivate them)
-2. Make sure to have an up to date credit card for heroku and google (gsuite)
-3. [API documentation](http://www.mlsb.info/documentation)
-4. [Admin Console](http://www.mlsb.info/admin/login)
-## There are two main helps pages
-1. [Developer how to](Developer-How-To)
-2. [Convenor guide](Convenor-Guide)
 
+The wiki is now being closed. Most documentation has been moved to a shared drive with the actual convenors. The wiki has not been updated for years and any relevant info is now on the shared drive.
+
+
+<img width="715" alt="image" src="https://github.com/user-attachments/assets/0bd35c5b-6ae9-4583-a597-70bf1dbcae2a" />
