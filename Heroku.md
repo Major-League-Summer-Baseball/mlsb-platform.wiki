@@ -1,4 +1,4 @@
-# Heroku
+# Obsolete ~~Heroku~~ - Moved to Fly.io
 [Heroku](https://dashboard.heroku.com/apps) is used to host the website along with the facebook bot. They are two separate applications. One should test locally and then push to Heroku when they want to push the results to the website. The apps panel gives you a quick overview of the various applications.
 
 ## Pushing And Deployment
